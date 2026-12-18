@@ -2,7 +2,7 @@
 
 **Full-Stack Developer** in Lahore, Pakistan, working across Django, React, Node.js, Python and DevOps.
 
-I currently work as a Full-Stack Developer at **[Arrivy](https://www.arrivy.com)**, a SaaS platform for field-service scheduling, real-time crew tracking and customer notifications. I build features end to end: REST APIs in Python/Django and Node.js, React interfaces, database work, tests, and Docker-based CI/CD.
+I have worked  as a Full-Stack Developer at **[Arrivy](https://www.arrivy.com)**, a SaaS platform for field-service scheduling, real-time crew tracking and customer notifications. I build features end to end: REST APIs in Python/Django and Node.js, React interfaces, database work, tests, and Docker-based CI/CD.
 
 - Portfolio: **[shaziadev.github.io](https://shaziadev.github.io)**
 - LinkedIn: [linkedin.com/in/shazia-abbas-b37622309](https://www.linkedin.com/in/shazia-abbas-b37622309)
